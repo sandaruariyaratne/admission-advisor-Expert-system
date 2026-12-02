@@ -2,7 +2,7 @@
 
 **Spoken words:** about 540 (3 min 50 s at a calm 140 words a minute). Dropping the optional Part 3e saves about 10 seconds.
 **Format:** screen recording of the app with your voice. Your face in a corner is optional.
-Replace the `[brackets]` before you record.
+The title slide shows the module (CM3610 Expert Systems), your name (Y S D Ariyarathna) and index number (235507G).
 
 ---
 
@@ -22,8 +22,8 @@ Replace the `[brackets]` before you record.
 
 **Screen:** home page, top. Let the animation play (sun, clouds, the waving child).
 
-> Hello, I'm **[your name]**, **[index number]**, and this is my expert system for
-> **[course code] Expert Systems**.
+> Hello, I'm **Y S D Ariyarathna**, index number **235507G**, and this is my expert
+> system for **CM3610 Expert Systems**.
 >
 > In Sri Lanka, getting a child into a good government school for Grade 1 is one of
 > the most stressful decisions a family makes. Parents must understand a long

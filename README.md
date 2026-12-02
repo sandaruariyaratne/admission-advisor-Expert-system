@@ -1,6 +1,6 @@
 # Grade 1 School Admission Advisor — an expert system
 
-**CM3610 Expert Systems** · Sandaru Dasun Ariyarathna · 235507G
+**CM3610 Expert Systems** · Y S D Ariyarathna · 235507G
 
 A rule-based expert system (CLIPS shell, Python + Flask web interface) that advises
 Sri Lankan parents on Grade 1 government school admission: which schools are
