@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grade 1 Advisor – Knowledge editor</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F8FD}
+a{color:#0E7C70}a:hover{color:#0A5F56}
+.h{font-family:'Baloo 2',system-ui,sans-serif}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,35,63,.16)}
+.fade-up{animation:fadeUp .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.num{transition:border-color .15s ease,box-shadow .15s ease}
+.num:focus{outline:none;border-color:#0E7C70;box-shadow:0 0 0 4px rgba(14,124,112,.18)}
+.row:hover{background:#F5F8FD}
+.gear{animation:spin 10s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F5F8FD;font-family:'Nunito',system-ui,sans-serif;color:#13233F">
+
+<header style="background:#13233F;color:#FFFFFF">
+  <div style="max-width:1280px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#FFFFFF">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#FFFFFF" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg>
+      <span class="h" style="font-weight:800;font-size:20px">Grade 1 Advisor</span>
+      <span style="background:#F4A51C;color:#13233F;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px">ADMIN</span>
+    </a>
+    <div style="display:flex;gap:10px;align-items:center">
+      <span style="color:#C9D3E6;font-size:14px;font-weight:700">Admission year</span>
+      <label for="year" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Admission year</label>
+      <input id="year" class="num" type="number" defaultValue="2027" style="width:90px;border:2px solid #2B3E6B;background:#2B3E6B;color:#FFFFFF;border-radius:12px;padding:8px 10px;font:inherit;font-weight:800;font-size:16px;min-height:40px;box-sizing:border-box">
+    </div>
+  </div>
+</header>
+
+<div style="max-width:1280px;margin:0 auto;padding:32px;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start">
+  <nav aria-label="Knowledge base" style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
+      <svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><g class="gear"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z" fill="none" stroke="#0E7C70" stroke-width="2"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 00-1.7-1L15 3h-4l-.4 2.6a7.4 7.4 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4z" fill="none" stroke="#0E7C70" stroke-width="2" stroke-linejoin="round"/></g></svg>
+      <div><h1 class="h" style="margin:0;font-size:26px;line-height:1.05;font-weight:800">Knowledge editor</h1><span style="font-size:13px;color:#4A5873;font-weight:700">Domain knowledge only</span></div>
+    </div>
+    <sc-for list="{{tabs}}" as="t" hint-placeholder-count="3">
+      <button type="button" onClick="{{t.pick}}" aria-current="{{t.current}}" style="display:flex;align-items:center;gap:12px;text-align:left;border:0;background:{{t.bg}};color:{{t.fg}};border-radius:16px;padding:14px 16px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;min-height:44px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{t.icon}}"/></svg>
+        <span style="flex:1">{{t.label}}</span>
+        <span style="font-size:12px;opacity:.8">{{t.file}}</span>
+      </button>
+    </sc-for>
+    <div style="margin-top:12px;background:#DDF3EF;color:#0A5F56;border-radius:18px;padding:16px;font-size:14px;line-height:1.55;font-weight:700">Changes here update the knowledge base only. The inference engine and the problem-solving rules do not change.</div>
+  </nav>
+
+  <main style="flex:999 1 720px;min-width:0">
+    <sc-if value="{{isScheme}}" hint-placeholder-val="{{ true }}">
+      <div class="fade-up" style="display:flex;flex-direction:column;gap:20px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+          <div><h2 class="h" style="margin:0;font-size:32px;font-weight:800">Admission mark scheme</h2><p style="margin:4px 0 0;color:#4A5873;font-size:16px">Copy these values from the official circular for the admission year.</p></div>
+          <div style="display:flex;gap:10px">
+            <button type="button" class="btn" style="border:2px solid #E2E8F3;background:#FFFFFF;border-radius:999px;padding:12px 18px;font:inherit;font-weight:800;font-size:15px;color:#13233F;cursor:pointer;min-height:44px">Reset</button>
+            <button type="button" class="btn" style="border:0;background:#0E7C70;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;font-size:15px;color:#FFFFFF;cursor:pointer;min-height:44px">Save changes</button>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px">
+          <sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+            <section style="background:#FFFFFF;border:1px solid #E2E8F3;border-radius:24px;padding:22px">
+              <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
+                <span style="width:42px;height:42px;border-radius:14px;background:{{g.soft}};display:grid;place-items:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{g.ink}}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{g.icon}}"/></svg></span>
+                <h3 class="h" style="margin:0;font-size:20px;font-weight:800">{{g.title}}</h3>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <sc-for list="{{g.items}}" as="it" hint-placeholder-count="5">
+                  <div class="row" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 8px;border-radius:12px">
+                    <label for="{{it.id}}" style="font-size:15px;font-weight:600">{{it.label}}</label>
+                    <span style="display:flex;align-items:center;gap:6px">
+                      <input id="{{it.id}}" class="num" type="number" step="any" defaultValue="{{it.value}}" style="width:84px;text-align:right;border:2px solid #E2E8F3;border-radius:12px;padding:8px 10px;font:inherit;font-weight:800;font-size:16px;color:#13233F;min-height:40px;box-sizing:border-box">
+                      <span style="width:26px;font-size:13px;color:#4A5873;font-weight:700">{{it.unit}}</span>
+                    </span>
+                  </div>
+                </sc-for>
+              </div>
+            </section>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isSchools}}" hint-placeholder-val="{{ false }}">
+      <div class="fade-up" style="display:flex;flex-direction:column;gap:20px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+          <div><h2 class="h" style="margin:0;font-size:32px;font-weight:800">Schools data</h2><p style="margin:4px 0 0;color:#4A5873;font-size:16px">Dynamic knowledge, loaded from data/schools.csv</p></div>
+          <div style="display:flex;gap:10px">
+            <button type="button" class="btn" style="border:2px solid #E2E8F3;background:#FFFFFF;border-radius:999px;padding:12px 18px;font:inherit;font-weight:800;font-size:15px;color:#13233F;cursor:pointer;min-height:44px">Import CSV</button>
+            <button type="button" class="btn" style="border:0;background:#0E7C70;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;font-size:15px;color:#FFFFFF;cursor:pointer;min-height:44px">Add school</button>
+          </div>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #E2E8F3;border-radius:24px;overflow-x:auto">
+          <table style="width:100%;border-collapse:collapse;font-size:15px;min-width:820px">
+            <thead>
+              <tr style="text-align:left;color:#4A5873;font-size:13px;letter-spacing:.04em">
+                <th scope="col" style="padding:16px 18px;border-bottom:1px solid #E2E8F3">SCHOOL</th>
+                <th scope="col" style="padding:16px 10px;border-bottom:1px solid #E2E8F3">DISTRICT</th>
+                <th scope="col" style="padding:16px 10px;border-bottom:1px solid #E2E8F3">GENDER</th>
+                <th scope="col" style="padding:16px 10px;border-bottom:1px solid #E2E8F3">MEDIUM</th>
+                <th scope="col" style="padding:16px 10px;border-bottom:1px solid #E2E8F3;text-align:right">PLACES</th>
+                <th scope="col" style="padding:16px 10px;border-bottom:1px solid #E2E8F3;text-align:right">APPLICANTS</th>
+                <th scope="col" style="padding:16px 18px;border-bottom:1px solid #E2E8F3;text-align:right">CUT-OFF (PROX / PP / SIB)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <sc-for list="{{schools}}" as="s" hint-placeholder-count="10">
+                <tr class="row">
+                  <td style="padding:14px 18px;border-bottom:1px solid #EEF2F8;font-weight:800">{{s.name}}</td>
+                  <td style="padding:14px 10px;border-bottom:1px solid #EEF2F8">{{s.district}}</td>
+                  <td style="padding:14px 10px;border-bottom:1px solid #EEF2F8">{{s.gender}}</td>
+                  <td style="padding:14px 10px;border-bottom:1px solid #EEF2F8">{{s.media}}</td>
+                  <td style="padding:14px 10px;border-bottom:1px solid #EEF2F8;text-align:right;font-weight:700">{{s.places}}</td>
+                  <td style="padding:14px 10px;border-bottom:1px solid #EEF2F8;text-align:right;font-weight:700">{{s.applicants}}</td>
+                  <td style="padding:14px 18px;border-bottom:1px solid #EEF2F8;text-align:right;font-weight:700">{{s.cuts}}</td>
+                </tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isQuestions}}" hint-placeholder-val="{{ false }}">
+      <div class="fade-up" style="display:flex;flex-direction:column;gap:20px">
+        <div><h2 class="h" style="margin:0;font-size:32px;font-weight:800">Question bank</h2><p style="margin:4px 0 0;color:#4A5873;font-size:16px">What to ask, and what to do when a parent answers “I don't know”</p></div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <sc-for list="{{questions}}" as="q" hint-placeholder-count="6">
+            <article style="background:#FFFFFF;border:1px solid #E2E8F3;border-radius:20px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+              <div style="flex:1 1 380px;min-width:0"><span style="font-size:12px;font-weight:800;color:#4A5873">{{q.id}}</span><p style="margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.45">{{q.text}}</p></div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <span style="font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;background:#EEF2F8">Priority {{q.p}}</span>
+                <span style="font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;background:{{q.bg}};color:{{q.fg}}">{{q.policy}}</span>
+              </div>
+            </article>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+  </main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'scheme' };
+  }
+  renderVals() {
+    var self = this;
+    var tab = this.state.tab;
+    var tabs = [
+      { id: 'scheme', label: 'Mark scheme', file: '03_scheme', icon: 'M4 6h16M4 12h10M4 18h7' },
+      { id: 'schools', label: 'Schools data', file: 'schools.csv', icon: 'M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6' },
+      { id: 'questions', label: 'Question bank', file: '02_questions', icon: 'M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z' }
+    ].map(function (t) {
+      var on = tab === t.id;
+      return Object.assign({}, t, { current: on ? 'page' : 'false', bg: on ? '#13233F' : '#FFFFFF', fg: on ? '#FFFFFF' : '#13233F', pick: function () { self.setState({ tab: t.id }); } });
+    });
+    var mk = function (pre, rows) { return rows.map(function (r, i) { return { id: pre + i, label: r[0], value: r[1], unit: r[2] || '' }; }); };
+    var groups = [
+      { title: 'Share of places', ink: '#0A5F56', soft: '#DDF3EF', icon: 'M12 3v9l7 4M12 21a9 9 0 110-18 9 9 0 010 18z',
+        items: mk('q', [['Proximity', 50, '%'], ['Past pupil', 26, '%'], ['Sibling', 15, '%'], ['Education staff', 6, '%'], ['Transferred officer', 2, '%'], ['Returned from abroad', 1, '%']]) },
+      { title: 'Proximity marks', ink: '#7A4700', soft: '#FFF1D6', icon: 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6',
+        items: mk('p', [['Per year on the register', 7], ['Deed in a parent’s name', 10], ['Registered lease', 6], ['Informal rental', 3], ['Each supporting document', 1], ['Distance base', 50], ['Less per closer school', 5]]) },
+      { title: 'Past pupil marks', ink: '#1D4AAE', soft: '#E6EEFF', icon: 'M2 9l10-5 10 5-10 5-10-5zM6 11v5c3 2 9 2 12 0v-5',
+        items: mk('pp', [['Per year studied', 3], ['Sat A/L at the school', 11], ['National achievement', 25], ['Past pupils’ association', 10], ['Distance base', 15], ['Less per closer school', 3]]) },
+      { title: 'Uncertainty (Bayes)', ink: '#5B3FC4', soft: '#ECE7FF', icon: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+        items: mk('u', [['Strong margin from', 10, 'mk'], ['Borderline margin from', -5, 'mk'], ['LR when strong', 40, '×'], ['LR when above', 10, '×'], ['LR when borderline', 1.5, '×'], ['LR when below', 0.2, '×']]) }
+    ];
+    var schools = [
+      ['Lakpura National College', 'Colombo', 'Boys', 'Sinhala', 240, 2600, '92 / 78 / 80'],
+      ['Nelum Balika Vidyalaya', 'Colombo', 'Girls', 'Sinhala', 200, 2200, '90 / 75 / 78'],
+      ['Saraswathi Hindu College', 'Colombo', 'Mixed', 'Tamil', 120, 700, '84 / 68 / 70'],
+      ['Thilakaratne Primary School', 'Colombo', 'Mixed', 'Sinhala, Tamil', 80, 220, '60 / 45 / 50'],
+      ['Seethawaka Central College', 'Colombo', 'Mixed', 'Sinhala', 140, 520, '74 / 56 / 60'],
+      ['Kelani Maha Vidyalaya', 'Gampaha', 'Mixed', 'Sinhala, Tamil', 160, 900, '80 / 62 / 66'],
+      ['Ruwanpura Central College', 'Gampaha', 'Mixed', 'Sinhala', 120, 450, '72 / 55 / 60'],
+      ['Mahanuwara Royal School', 'Kandy', 'Boys', 'Sinhala, Tamil', 200, 1500, '88 / 74 / 76'],
+      ["Udarata Girls' College", 'Kandy', 'Girls', 'Sinhala', 160, 1100, '86 / 70 / 74'],
+      ['Peradeniya Model School', 'Kandy', 'Mixed', 'Sinhala, Tamil', 120, 380, '70 / 52 / 58']
+    ].map(function (r) { return { name: r[0], district: r[1], gender: r[2], media: r[3], places: r[4], applicants: r[5].toLocaleString('en'), cuts: r[6] }; });
+    var pol = {
+      none: ['Required', '#FDE3DE', '#9A2A19'],
+      assume: ['Assume a default', '#FFF1D6', '#7A4700'],
+      data: ['Assume from school data', '#FFF1D6', '#7A4700'],
+      ignore: ['Leave the condition out', '#E6EEFF', '#1D4AAE'],
+      alt: ['Ask an easier question', '#DDF3EF', '#0A5F56']
+    };
+    var questions = [
+      ['child-dob', 'What is the child’s date of birth?', 10, 'none'],
+      ['medium', 'In which medium should the child study?', 10, 'none'],
+      ['register-years', 'In how many of the last 5 years was a parent registered on the electoral register at your current address?', 6, 'assume'],
+      ['closer', 'How many other government schools with Grade 1 classes are closer to your home than {school}?', 6, 'data'],
+      ['ownership', 'What document proves your residence at this address?', 5, 'alt'],
+      ['support-docs', 'How many other address documents do you have?', 4, 'ignore']
+    ].map(function (q) { var p = pol[q[3]]; return { id: q[0], text: q[1], p: q[2], policy: p[0], bg: p[1], fg: p[2] }; });
+    return {
+      tabs: tabs, groups: groups, schools: schools, questions: questions,
+      isScheme: tab === 'scheme', isSchools: tab === 'schools', isQuestions: tab === 'questions'
+    };
+  }
+}
+</script>
+</body>
+</html>

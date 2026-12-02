@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grade 1 Advisor — school admission expert system</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23F4A51C'/%3E%3Cpath d='M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z' fill='%23fff' stroke='%2313233F' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="/" data-go="home" aria-label="Grade 1 Advisor, home">
+        <svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#FFFFFF" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg>
+        <span class="logo-text">Grade 1 Advisor<small>School admission expert system</small></span>
+      </a>
+      <div id="stepper-slot"></div>
+      <nav class="nav" aria-label="Sections">
+        <button type="button" class="nav-link" data-tab="consult">Advisor</button>
+        <button type="button" class="nav-link" data-tab="about">How it works</button>
+        <button type="button" class="nav-link" data-tab="kb">Knowledge base</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HOME -->
+    <section id="tab-home" class="panel is-active">
+      <section class="wrap hero">
+        <div class="hero-text">
+          <p class="pill fade-up"><span class="dot pulse"></span><span id="hero-year">Admission year</span> · Based on the Ministry circular</p>
+          <h1 class="display fade-up d1">Find the right <span class="squiggle">Grade 1 school<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path class="draw" d="M4 14 C 60 2, 120 2, 160 10 S 260 18, 296 6"/></svg></span><br>for your child</h1>
+          <p class="lede fade-up d2">Answer a few simple questions. The advisor checks eligibility, picks the best admission category for each school, estimates your marks and your chance of a place — and explains every step.</p>
+          <div class="row fade-up d3">
+            <button type="button" class="btn btn-dark btn-lg" data-go="schools">Start the consultation
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <a class="btn btn-light btn-lg" href="#how">See how it works</a>
+          </div>
+          <ul class="ticks fade-up d4">
+            <li>Rules from the admission circular</li>
+            <li>Says why it asks each question</li>
+            <li>“I'm not sure” is a valid answer</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <svg viewBox="0 0 560 470" role="img" aria-label="A smiling child in a white school uniform with a yellow school bag waves in front of a school building">
+            <circle cx="290" cy="250" r="214" fill="#E3ECFF"/>
+            <g transform="translate(470 86)">
+              <g class="spin"><circle r="62" fill="none"/><path d="M0 -46V-60M0 46V60M46 0H60M-46 0H-60M32.5 -32.5L42.4 -42.4M-32.5 32.5L-42.4 42.4M32.5 32.5L42.4 42.4M-32.5 -32.5L-42.4 -42.4" stroke="#F4A51C" stroke-width="5" stroke-linecap="round"/></g>
+              <circle r="34" fill="#F4A51C"/><circle cx="-10" cy="-10" r="10" fill="#FFC95C"/>
+            </g>
+            <g class="drift"><path d="M40 118h96a22 22 0 000-44 30 30 0 00-56-10 24 24 0 00-40 54z" fill="#FFFFFF"/></g>
+            <g class="drift2"><path d="M262 70h62a15 15 0 000-30 20 20 0 00-38-6 16 16 0 00-24 36z" fill="#FFFFFF"/></g>
+            <path d="M0 392 Q 150 340 300 366 T 560 372 V470 H0z" fill="#BFE3CF"/>
+            <path d="M0 430 Q 200 390 380 420 T 560 416 V470 H0z" fill="#9FD4B9"/>
+            <path d="M262 364 L298 364 L346 470 L214 470 Z" fill="#F3E6C9"/>
+            <rect x="80" y="282" width="16" height="96" rx="4" fill="#8A5A35"/>
+            <circle cx="88" cy="252" r="48" fill="#2F9E74"/><circle cx="56" cy="288" r="34" fill="#3BB384"/><circle cx="120" cy="286" r="36" fill="#3BB384"/>
+            <g stroke="#13233F" stroke-width="3">
+              <rect x="146" y="234" width="68" height="130" fill="#FFFFFF"/><rect x="346" y="234" width="68" height="130" fill="#FFFFFF"/>
+              <rect x="140" y="222" width="80" height="14" rx="3" fill="#E0533D"/><rect x="340" y="222" width="80" height="14" rx="3" fill="#E0533D"/>
+              <rect x="200" y="190" width="160" height="174" fill="#FFFFFF"/>
+              <line x1="280" y1="130" x2="280" y2="66"/>
+            </g>
+            <path class="wave" d="M281 68 h36 l-9 10 9 10 h-36z" fill="#F4A51C" stroke="#13233F" stroke-width="2.5" stroke-linejoin="round"/>
+            <polygon points="186,196 280,126 374,196" fill="#E0533D" stroke="#13233F" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="280" cy="168" r="16" fill="#FFFFFF" stroke="#13233F" stroke-width="3"/>
+            <path d="M280 168V158M280 168l7 4" stroke="#13233F" stroke-width="2.5" stroke-linecap="round"/>
+            <g fill="#9CC3FF" stroke="#13233F" stroke-width="3">
+              <rect x="216" y="210" width="34" height="30" rx="4"/><rect x="310" y="210" width="34" height="30" rx="4"/>
+              <rect x="164" y="258" width="32" height="30" rx="4"/><rect x="364" y="258" width="32" height="30" rx="4"/>
+              <rect x="164" y="304" width="32" height="30" rx="4"/><rect x="364" y="304" width="32" height="30" rx="4"/>
+            </g>
+            <rect x="226" y="252" width="108" height="28" rx="6" fill="#F4A51C" stroke="#13233F" stroke-width="2.5"/>
+            <text x="280" y="272" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="15" fill="#13233F" letter-spacing="2">SCHOOL</text>
+            <path d="M258 364 V312 a22 22 0 0 1 44 0 V364z" fill="#0E7C70" stroke="#13233F" stroke-width="3"/>
+            <circle cx="292" cy="340" r="3" fill="#F4A51C"/>
+            <rect x="246" y="360" width="68" height="8" rx="2" fill="#D7DEEA" stroke="#13233F" stroke-width="2"/>
+            <g transform="translate(36 380)" stroke="#13233F" stroke-width="2.5">
+              <rect x="0" y="34" width="70" height="14" rx="3" fill="#2B63D9"/><rect x="6" y="20" width="62" height="14" rx="3" fill="#E0533D"/><rect x="2" y="6" width="58" height="14" rx="3" fill="#F4A51C"/>
+            </g>
+            <g transform="translate(136 140)"><g class="float"><path d="M0 30 L30 0 L40 10 L10 40 L-2 42 Z" fill="#F4A51C" stroke="#13233F" stroke-width="2.5" stroke-linejoin="round"/><path d="M-2 42 L2 34 L8 40 Z" fill="#13233F"/></g></g>
+            <g transform="translate(410 196)"><g class="float2"><path d="M14 0 L18 10 L28 10 L20 17 L23 28 L14 21 L5 28 L8 17 L0 10 L10 10 Z" fill="#FFC95C" stroke="#13233F" stroke-width="2.2" stroke-linejoin="round"/></g></g>
+            <g transform="translate(486 392)"><g class="float"><rect width="38" height="38" rx="6" fill="#DDF3EF" stroke="#13233F" stroke-width="2.5"/><text x="19" y="27" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="22" fill="#0E7C70">අ</text></g></g>
+            <g transform="translate(440 300)"><g class="bob">
+              <rect x="8" y="6" width="28" height="44" rx="9" fill="#F4A51C" stroke="#13233F" stroke-width="2.5"/>
+              <rect x="12" y="24" width="20" height="12" rx="4" fill="#FFC95C" stroke="#13233F" stroke-width="2"/>
+              <rect x="-14" y="72" width="10" height="38" rx="4" fill="#8D5A3B"/><rect x="4" y="72" width="10" height="38" rx="4" fill="#8D5A3B"/>
+              <ellipse cx="-10" cy="112" rx="10" ry="5" fill="#13233F"/><ellipse cx="10" cy="112" rx="10" ry="5" fill="#13233F"/>
+              <rect x="-19" y="52" width="38" height="26" rx="6" fill="#2B3E6B" stroke="#13233F" stroke-width="2.5"/>
+              <path d="M-22 12 q22 -12 44 0 l4 46 h-52z" fill="#FFFFFF" stroke="#13233F" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M-6 6 l6 10 l6 -10" fill="none" stroke="#13233F" stroke-width="2"/>
+              <path d="M14 12 L18 50" stroke="#F4A51C" stroke-width="4"/>
+              <g class="hand"><path d="M-20 18 q-16 6 -24 -18" fill="none" stroke="#8D5A3B" stroke-width="9" stroke-linecap="round"/></g>
+              <circle cy="-14" r="22" fill="#8D5A3B"/>
+              <path d="M-22 -16 a22 22 0 0 1 44 0 q-10 -9 -22 -7 q-12 -2 -22 7z" fill="#1C1C1C"/>
+              <circle cx="-7" cy="-12" r="2.6" fill="#13233F"/><circle cx="7" cy="-12" r="2.6" fill="#13233F"/>
+              <circle cx="-12" cy="-4" r="4" fill="#E89A80" opacity=".7"/><circle cx="12" cy="-4" r="4" fill="#E89A80" opacity=".7"/>
+              <path d="M-6 -3 q6 6 12 0" fill="none" stroke="#13233F" stroke-width="2.2" stroke-linecap="round"/>
+            </g></g>
+          </svg>
+          <div class="float-chip chip-a float2" aria-hidden="true">
+            <span class="chip-icon teal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span>
+            <span><small>Every mark explained</small><b>Rule by rule</b></span>
+          </div>
+          <div class="float-chip chip-b float" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="#2B3E6B" stroke-width="6"/><circle cx="22" cy="22" r="18" fill="none" stroke="#F4A51C" stroke-width="6" stroke-linecap="round" stroke-dasharray="113" stroke-dashoffset="30" transform="rotate(-90 22 22)"/></svg>
+            <span><small>Chance of a place</small><b>Bayes + MYCIN</b></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="band-white">
+        <div class="wrap">
+          <p class="eyebrow">How it works</p>
+          <h2 class="h2">Four friendly steps</h2>
+          <div class="grid-4">
+            <article class="step-card"><div class="step-top"><span class="icon-box marigold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6M12 5V2h3"/></svg></span><span class="step-num">01</span></div><h3>Pick your schools</h3><p>Choose up to four schools you are thinking of applying to.</p></article>
+            <article class="step-card"><div class="step-top"><span class="icon-box teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1-1.5 2M12 16.5v.01"/></svg></span><span class="step-num">02</span></div><h3>Answer simple questions</h3><p>It asks only what it needs, most important first. Not sure? Say so.</p></article>
+            <article class="step-card"><div class="step-top"><span class="icon-box blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="step-num">03</span></div><h3>See your chances</h3><p>For each school: the best category, your estimated marks, and last year's cut-off.</p></article>
+            <article class="step-card"><div class="step-top"><span class="icon-box coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg></span><span class="step-num">04</span></div><h3>Get clear advice</h3><p>Ranked options, a backup plan, and which documents would add marks.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section">
+        <div class="section-head">
+          <div><p class="eyebrow">Admission categories</p><h2 class="h2">Six ways to apply</h2></div>
+          <p class="muted">Grade 1 places are shared among six categories. The advisor checks every one that fits your family and picks the strongest.</p>
+        </div>
+        <div class="grid-3" id="category-cards"></div>
+      </section>
+
+      <section class="wrap section-tight">
+        <div class="why-band">
+          <div>
+            <p class="eyebrow on-dark">Why &amp; how</p>
+            <h2 class="h2 on-dark">It explains itself</h2>
+            <p class="on-dark-muted">Ask why a question matters, or how a result was reached. Every answer traces back to a rule you can read.</p>
+            <button type="button" class="btn btn-marigold" data-go="schools">Try it now</button>
+          </div>
+          <div class="chat">
+            <div class="bubble me fade-up">Why do you need my electoral register years?</div>
+            <div class="bubble-row fade-up d2">
+              <svg class="owl-mini" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="26" fill="#F4A51C"/><ellipse cx="26" cy="31" rx="15" ry="14" fill="#FFFFFF"/><circle cx="19" cy="24" r="7" fill="#FFFFFF" stroke="#13233F" stroke-width="2"/><circle cx="33" cy="24" r="7" fill="#FFFFFF" stroke="#13233F" stroke-width="2"/><circle cx="19" cy="24" r="3" fill="#13233F"/><circle cx="33" cy="24" r="3" fill="#13233F"/><path d="M23 31l3 4 3-4z" fill="#E0533D"/></svg>
+              <div class="bubble guru"><span class="tag teal">Rule P1</span><br>For the Proximity category, each year a parent was on the register at your address gives <b>7 marks</b>, up to 35 of 100.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer"><div class="wrap footer-inner"><span>The mark scheme and school data are illustrative samples. Check the official Ministry of Education circular for your admission year.</span><b>Rule-based expert system · CLIPS</b></div></footer>
+    </section>
+
+    <!-- ============================================================ ADVISOR -->
+    <section id="tab-consult" class="panel" aria-live="polite">
+      <div id="consult-view" class="wrap view"></div>
+    </section>
+
+    <!-- ============================================================ KNOWLEDGE BASE -->
+    <section id="tab-kb" class="panel">
+      <div class="admin-bar"><div class="wrap admin-bar-inner"><span class="tag marigold">ADMIN</span><span>For the person who maintains the advisor. Parents don't need this page.</span></div></div>
+      <div class="wrap admin">
+        <nav class="admin-nav" aria-label="Knowledge base">
+          <div class="admin-title">
+            <svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><g class="spin"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z" fill="none" stroke="#0E7C70" stroke-width="2"/><path d="M19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 00-1.7-1L15 3h-4l-.4 2.6a7.4 7.4 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4z" fill="none" stroke="#0E7C70" stroke-width="2" stroke-linejoin="round"/></g></svg>
+            <div><h1 class="h3">Knowledge base</h1><span class="muted small">Knowledge, kept apart from the engine</span></div>
+          </div>
+          <a class="admin-link" href="#kb-check">Check</a>
+          <a class="admin-link" href="#kb-scheme">Mark scheme <span id="config-count" class="count"></span></a>
+          <a class="admin-link" href="#kb-rules">Rules <span id="rule-count" class="count"></span></a>
+          <a class="admin-link" href="#kb-edit">Edit a rule file</a>
+          <a class="admin-link" href="#kb-data">School data</a>
+          <a class="admin-link" href="#kb-feedback">What parents said</a>
+          <p class="note-teal">Change the knowledge here and the next consultation uses it. Nothing in the inference engine needs to change.</p>
+        </nav>
+        <div class="admin-main">
+          <section class="card" id="kb-check">
+            <div class="card-head"><h2 class="h3">Check the knowledge base</h2><button class="btn btn-dark" id="kb-check-btn" type="button">Run the check</button></div>
+            <p class="muted">Looks for questions no rule needs, rules that need a missing question, broken follow-up questions and quotas that don't add up.</p>
+            <ul id="kb-issues" class="issues"></ul>
+          </section>
+          <section class="card" id="kb-scheme">
+            <form id="config-form" novalidate>
+              <div class="card-head">
+                <h2 class="h3">Mark scheme and rules of thumb</h2>
+                <div class="row">
+                  <span id="config-dirty" class="muted small" aria-live="polite"></span>
+                  <button class="btn btn-light" id="config-reset" type="button">Undo changes</button>
+                  <button class="btn btn-teal" id="config-save" type="submit">Save changes</button>
+                </div>
+              </div>
+              <p class="muted">Copy these numbers from the official circular for the admission year. Only the values change: the rule files keep their layout and comments, and the whole knowledge base is checked before anything is saved. The next consultation uses the new values.</p>
+              <p id="config-msg" class="status-line" role="status"></p>
+              <div id="config-groups" class="config-grid"></div>
+            </form>
+          </section>
+          <section class="card" id="kb-rules">
+            <div class="card-head"><h2 class="h3">Rules</h2>
+              <label class="search"><span class="visually-hidden">Search rules</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="rule-filter" type="search" placeholder="Search, e.g. distance or P1"></label>
+            </div>
+            <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Rule</th><th scope="col">What it does</th><th scope="col">File</th><th scope="col">Priority</th></tr></thead><tbody id="rule-rows"></tbody></table></div>
+            <pre id="rule-source" class="code" hidden></pre>
+          </section>
+          <section class="card" id="kb-edit">
+            <div class="card-head"><h2 class="h3">Edit a rule file</h2>
+              <div class="row"><label class="visually-hidden" for="kb-file">Rule file</label><select id="kb-file" class="select"></select><button class="btn btn-teal" id="kb-save" type="button">Save file</button></div>
+            </div>
+            <p class="muted">The whole knowledge base is checked before saving. If it no longer loads, nothing is saved.</p>
+            <label class="visually-hidden" for="kb-editor">Rule file contents</label>
+            <textarea id="kb-editor" class="editor" spellcheck="false"></textarea>
+            <p id="kb-save-msg" class="status-line" role="status"></p>
+          </section>
+          <section class="card" id="kb-data">
+            <div class="card-head"><h2 class="h3">School data</h2><button class="btn btn-teal" id="csv-save" type="button">Save school data</button></div>
+            <p class="muted">Places, applicants and last year's cut-off marks. A parser turns each row into a CLIPS fact. These are sample schools.</p>
+            <label class="visually-hidden" for="csv-editor">School data CSV</label>
+            <textarea id="csv-editor" class="editor short" spellcheck="false"></textarea>
+            <p id="csv-msg" class="status-line" role="status"></p>
+          </section>
+          <section class="card" id="kb-feedback">
+            <h2 class="h3">What parents said</h2>
+            <div id="feedback-list" class="muted">No feedback yet.</div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ ABOUT -->
+    <section id="tab-about" class="panel">
+      <div class="wrap about">
+        <div class="about-head">
+          <svg class="bob" width="110" height="118" viewBox="0 0 96 104" aria-hidden="true">
+            <path d="M20 30 L14 8 L34 22 Z" fill="#F4A51C"/><path d="M76 30 L82 8 L62 22 Z" fill="#F4A51C"/>
+            <ellipse cx="48" cy="58" rx="38" ry="42" fill="#F4A51C"/><ellipse cx="48" cy="70" rx="24" ry="26" fill="#FFF1D6"/>
+            <circle cx="34" cy="44" r="15" fill="#FFFFFF"/><circle cx="62" cy="44" r="15" fill="#FFFFFF"/>
+            <g class="blink"><circle cx="36" cy="45" r="6.5" fill="#13233F"/><circle cx="60" cy="45" r="6.5" fill="#13233F"/></g>
+            <path d="M43 56 L48 64 L53 56 Z" fill="#E0533D"/>
+            <rect x="26" y="28" width="44" height="6" rx="2" fill="#13233F"/><rect x="36" y="18" width="24" height="12" rx="2" fill="#13233F"/>
+          </svg>
+          <div>
+            <p class="eyebrow">A rule-based expert system built with CLIPS</p>
+            <h1 class="h1">How the advisor thinks</h1>
+            <p class="lede">It works like an experienced admissions officer. It knows the admission rules, asks only what it needs, weighs the evidence, and can always tell you which rule led to which conclusion. No machine learning, no language model.</p>
+          </div>
+        </div>
+
+        <h2 class="h2 small-gap">Three parts, kept apart</h2>
+        <div class="grid-3">
+          <article class="step-card"><span class="icon-box blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v12H3zM8 21h8M12 17v4"/></svg></span><h3>What you see</h3><p>The web page: questions, answers, explanations and the knowledge editor.</p></article>
+          <article class="step-card"><span class="icon-box teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zM19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 00-1.7-1L15 3h-4l-.4 2.6a7.4 7.4 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4z"/></svg></span><h3>The inference engine</h3><p>CLIPS matches facts against rules, builds the conflict set, picks which rule fires next, and repeats.</p></article>
+          <article class="step-card"><span class="icon-box marigold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12l4 4v12H4zM8 10h8M8 14h8M8 18h5"/></svg></span><h3>The knowledge base</h3><p>CLIPS rule files plus the school data, turned into facts by a parser.</p></article>
+        </div>
+
+        <h2 class="h2 small-gap">What makes it an expert system</h2>
+        <div class="features">
+          <article><h3>It asks the questions</h3><p>Each goal, such as "proximity marks for this school", lists what it needs. Anything missing becomes a question (backward chaining, rules BC1 and BC2). Past-pupil questions only appear if a parent studied at that school.</p></article>
+          <article><h3>It chooses what to do next</h3><p>When several questions or rules are possible, conflict resolution decides: most critical first, simplest first, or the CLIPS agenda order. Schools can be ordered by certainty, your preference, competition or distance.</p></article>
+          <article><h3>It copes with "I'm not sure"</h3><p>Depending on the question it assumes a typical value, leaves the item out, or asks an easier question instead. Each choice lowers the certainty of the result.</p></article>
+          <article><h3>It gives alternatives</h3><p>Every school is tried under every category that applies, so you see the best way in and the other ways too.</p></article>
+          <article><h3>It is honest about uncertainty</h3><p>Bayes' theorem combines how competitive the school is with how far your marks are above or below last year's cut-off. MYCIN certainty factors carry the doubt from assumed answers into the result.</p></article>
+          <article><h3>It uses experience, not only the rule book</h3><p>Besides the circular's marks, it applies an expert's rules of thumb: cut-offs at very popular schools tend to rise, rented addresses are often rejected at inspection, a long active past-pupil record helps, and every family should keep one safe school (rules H1 to H6).</p></article>
+          <article><h3>It notices answers that don't fit together</h3><p>It double-checks answers that don't usually go together, such as 13 years at a school but no A/L there, before relying on them (rules CK1 to CK4). It never questions values it had to assume.</p></article>
+          <article><h3>It explains itself</h3><p>"Why I'm asking" names the rule and goal behind every question. "How this was worked out" lists every rule that fired and the calculation.</p></article>
+          <article><h3>It advises</h3><p>Forward-chaining rules turn the facts into a checklist of things to do before you apply.</p></article>
+          <article><h3>It stops early when it must</h3><p>Eligibility rules (age, boys' or girls' school, medium) have the highest priority, so a child who can't apply isn't asked twenty questions.</p></article>
+        </div>
+        <p class="caution">The mark scheme follows the structure of the Ministry of Education Grade 1 admission circular, but the numbers and the schools are samples. Check the official circular for the admission year before relying on a result.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

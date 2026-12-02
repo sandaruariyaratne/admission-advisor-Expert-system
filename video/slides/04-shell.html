@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Choosing an expert system shell</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="slides.css">
+<script>if (location.search.includes('still')) document.documentElement.classList.add('still');</script>
+<style>
+  .body { display: flex; gap: 40px; margin-top: 44px; align-items: stretch; }
+  table { flex: 1 1 0; border-collapse: separate; border-spacing: 0 12px; font-size: 25px; }
+  th { text-align: left; font-size: 19px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 0 22px 2px; }
+  td { background: #fff; padding: 20px 22px; border-top: 2px solid var(--line); border-bottom: 2px solid var(--line); }
+  td:first-child { border-left: 2px solid var(--line); border-radius: 20px 0 0 20px; font-family: 'Baloo 2'; font-weight: 800; font-size: 30px; }
+  td:last-child { border-right: 2px solid var(--line); border-radius: 0 20px 20px 0; }
+  tr.chosen td { background: var(--teal-soft); border-color: var(--teal); }
+  .tag { font-weight: 800; font-size: 19px; padding: 6px 14px; border-radius: 999px; white-space: nowrap; }
+  .why { flex: 0 0 560px; background: var(--ink); color: #fff; border-radius: 32px; padding: 40px; display: flex; flex-direction: column; gap: 20px; }
+  .why h3 { font-size: 44px; color: var(--mari); }
+  .why ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; font-size: 25px; line-height: 1.4; }
+  .why li { display: flex; gap: 16px; align-items: flex-start; }
+  .why .tick { margin-top: 2px; }
+  .stack { margin-top: auto; background: var(--navy2); border-radius: 18px; padding: 16px 20px; font-size: 21px; color: var(--on-dark); }
+  .stack b { color: #fff; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="strip fade-up">
+    <div class="brand"><svg width="54" height="54" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#fff" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg><span>Grade 1 Advisor<small>CHOOSING A SHELL</small></span></div>
+    <span class="module">CM3610 · Expert Systems</span>
+  </div>
+  <p class="eyebrow fade-up d1">Shell = inference engine + interface + an empty knowledge base</p>
+  <h2 class="title fade-up d1">Which expert system shell?</h2>
+
+  <div class="body">
+    <table class="fade-up d2">
+      <thead><tr><th>Shell</th><th>Based on</th><th>Licence</th><th>For this project</th></tr></thead>
+      <tbody>
+        <tr><td>Crystal</td><td>Rule-based, 1980s–90s</td><td>Commercial</td><td><span class="tag coral">Hard to get today</span></td></tr>
+        <tr><td>Leonardo</td><td>Rules + frames, 1980s–90s</td><td>Commercial</td><td><span class="tag coral">Hard to get today</span></td></tr>
+        <tr><td>Flex</td><td>Prolog (LPA)</td><td>Commercial</td><td><span class="tag mari">Paid licence</span></td></tr>
+        <tr><td>Jess</td><td>Java, CLIPS-like rules</td><td>Free for academic use only</td><td><span class="tag mari">Licence limits</span></td></tr>
+        <tr class="chosen"><td>CLIPS</td><td>C, from NASA</td><td>Free, open source</td><td><span class="tag" style="background:var(--teal);color:#fff">Chosen</span></td></tr>
+      </tbody>
+    </table>
+    <div class="why fade-up d3">
+      <h3>Why CLIPS</h3>
+      <ul>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Free and still maintained</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Fast forward chaining (Rete), with salience and agenda strategies (depth, breadth, LEX, MEA…) for conflict resolution</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Facts and rules kept in plain files: easy to maintain</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Connects to Python, so it can run behind a web page</li>
+      </ul>
+      <p class="stack"><b>Built with:</b> CLIPS 6.4 · clipspy (Python) · Flask web interface</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

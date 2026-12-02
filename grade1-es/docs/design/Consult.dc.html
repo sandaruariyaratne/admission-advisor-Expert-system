@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grade 1 Advisor – Question</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F8FD}
+a{color:#0E7C70}a:hover{color:#0A5F56}
+.h{font-family:'Baloo 2',system-ui,sans-serif}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,35,63,.16)}
+.tile{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.tile:hover{transform:translateY(-3px) scale(1.03)}
+.fade-up{animation:fadeUp .7s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.grow{animation:grow 1.2s .2s cubic-bezier(.2,.8,.2,1) both;transform-origin:left center}
+@keyframes grow{from{transform:scaleX(0)}}
+.blink{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.tilt{animation:tilt 3.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+@keyframes tilt{0%,100%{transform:rotate(0)}50%{transform:rotate(-6deg)}}
+.pop{animation:pop .35s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.flow{stroke-dasharray:6 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F5F8FD;font-family:'Nunito',system-ui,sans-serif;color:#13233F">
+
+<header style="background:#FFFFFF;border-bottom:1px solid #E2E8F3">
+  <div style="max-width:1240px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#13233F">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#FFFFFF" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg>
+      <span class="h" style="font-weight:800;font-size:20px">Grade 1 Advisor</span>
+    </a>
+    <ol aria-label="Progress" style="list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;flex-wrap:wrap">
+      <li style="display:flex;align-items:center;gap:8px;color:#0A5F56"><span style="width:30px;height:30px;border-radius:50%;background:#0E7C70;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Schools</li>
+      <li aria-hidden="true" style="width:40px;height:3px;background:#0E7C70;border-radius:2px"></li>
+      <li aria-current="step" style="display:flex;align-items:center;gap:8px"><span style="width:30px;height:30px;border-radius:50%;background:#13233F;color:#FFFFFF;display:grid;place-items:center;font-size:14px">2</span>Questions</li>
+      <li aria-hidden="true" style="width:40px;height:3px;background:#E2E8F3;border-radius:2px"></li>
+      <li style="display:flex;align-items:center;gap:8px;color:#4A5873"><span style="width:30px;height:30px;border-radius:50%;background:#EEF2F8;display:grid;place-items:center;font-size:14px">3</span>Results</li>
+    </ol>
+    <button type="button" class="btn" style="border:2px solid #E2E8F3;background:#FFFFFF;border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;font-size:14px;color:#13233F;cursor:pointer;min-height:44px">Save &amp; finish later</button>
+  </div>
+</header>
+
+<main style="max-width:1240px;margin:0 auto;padding:36px 32px 72px;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start">
+  <div style="flex:999 1 640px;min-width:0;display:flex;flex-direction:column;gap:20px">
+
+    <section class="fade-up" style="background:#FFFFFF;border-radius:30px;padding:36px;box-shadow:0 20px 50px rgba(19,35,63,.08)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:12px">
+        <span style="font-weight:800;color:#4A5873;font-size:15px">Question 9 · about 6 more to go</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;background:#FFF1D6;color:#7A4700;font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>
+          Lakpura National College · Proximity
+        </span>
+      </div>
+      <div role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="Consultation progress" style="height:12px;background:#EEF2F8;border-radius:999px;overflow:hidden;margin-bottom:32px">
+        <div class="grow" style="width:60%;height:100%;background:#0E7C70;border-radius:999px"></div>
+      </div>
+
+      <h1 class="h" style="margin:0 0 12px;font-size:34px;line-height:1.18;font-weight:800">In how many of the last 5 years was a parent registered on the electoral register at your current address?</h1>
+      <p style="display:flex;gap:10px;align-items:flex-start;margin:0 0 28px;color:#4A5873;font-size:16px;line-height:1.55">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2B63D9" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="flex:none;margin-top:1px"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg>
+        Check the certified electoral register extracts from your Grama Niladhari or the election office.
+      </p>
+
+      <div role="radiogroup" aria-label="Years on the register" style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:16px">
+        <sc-for list="{{years}}" as="y" hint-placeholder-count="6">
+          <button type="button" class="tile" role="radio" aria-checked="{{y.on}}" onClick="{{y.pick}}" style="border:3px solid {{y.border}};background:{{y.bg}};color:{{y.fg}};border-radius:22px;padding:16px 0 12px;font:inherit;cursor:pointer;min-height:96px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:{{y.shadow}}">
+            <span class="h" style="font-size:38px;font-weight:800;line-height:1">{{y.n}}</span>
+            <span style="font-size:13px;font-weight:700;opacity:.85">{{y.unit}}</span>
+          </button>
+        </sc-for>
+      </div>
+
+      <button type="button" onClick="{{pickUnknown}}" aria-pressed="{{unknownOn}}" class="tile" style="width:100%;display:flex;align-items:center;justify-content:center;gap:10px;border:3px dashed {{unknownBorder}};background:{{unknownBg}};color:#13233F;border-radius:22px;padding:14px;font:inherit;font-weight:800;font-size:17px;cursor:pointer;min-height:56px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1-1.5 2M12 16.5v.01"/></svg>
+        I don't know
+      </button>
+      <sc-if value="{{unknownOn}}" hint-placeholder-val="{{ false }}">
+        <p class="pop" style="margin:14px 0 0;background:#FFF1D6;color:#5C3600;border-radius:16px;padding:14px 18px;font-size:15px;line-height:1.5;font-weight:600">That's fine. I'll assume <b>3 years</b> and lower my confidence in this answer to <b>60%</b>. You can change it later.</p>
+      </sc-if>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:32px">
+        <a class="btn" href="Schools.dc.html" style="display:inline-flex;align-items:center;gap:8px;color:#13233F;text-decoration:none;font-weight:800;font-size:16px;padding:14px 20px;border-radius:999px;border:2px solid #E2E8F3;min-height:44px">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back
+        </a>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button type="button" class="btn" onClick="{{toggleWhy}}" aria-expanded="{{showWhy}}" style="display:inline-flex;align-items:center;gap:8px;background:#E6EEFF;color:#1D4AAE;border:0;font:inherit;font-weight:800;font-size:16px;padding:14px 22px;border-radius:999px;cursor:pointer;min-height:44px">Why do you ask?</button>
+          <a class="btn" href="Results.dc.html" style="display:inline-flex;align-items:center;gap:10px;background:#13233F;color:#FFFFFF;text-decoration:none;font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;min-height:44px">
+            Next<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <sc-if value="{{showWhy}}" hint-placeholder-val="{{ true }}">
+      <section class="fade-up d1" style="background:#13233F;color:#FFFFFF;border-radius:30px;padding:28px 32px;display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start">
+        <svg width="96" height="104" viewBox="0 0 96 104" role="img" aria-label="Guru the owl, your guide" style="flex:none">
+          <g class="tilt">
+            <path d="M20 30 L14 8 L34 22 Z" fill="#F4A51C"/><path d="M76 30 L82 8 L62 22 Z" fill="#F4A51C"/>
+            <ellipse cx="48" cy="58" rx="38" ry="42" fill="#F4A51C"/>
+            <ellipse cx="48" cy="70" rx="24" ry="26" fill="#FFF1D6"/>
+            <circle cx="34" cy="44" r="15" fill="#FFFFFF"/><circle cx="62" cy="44" r="15" fill="#FFFFFF"/>
+            <g class="blink"><circle cx="36" cy="45" r="6.5" fill="#13233F"/><circle cx="60" cy="45" r="6.5" fill="#13233F"/></g>
+            <circle cx="38" cy="43" r="2" fill="#FFFFFF"/><circle cx="62" cy="43" r="2" fill="#FFFFFF"/>
+            <path d="M43 56 L48 64 L53 56 Z" fill="#E0533D"/>
+            <path d="M36 72q4 3 8 0M52 72q4 3 8 0M44 82q4 3 8 0" fill="none" stroke="#E5B65C" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="26" y="28" width="44" height="6" rx="2" fill="#13233F"/><rect x="36" y="18" width="24" height="12" rx="2" fill="#13233F"/>
+          </g>
+        </svg>
+        <div style="flex:1 1 360px;min-width:0">
+          <p style="margin:0 0 4px;font-weight:800;color:#F4A51C;letter-spacing:.08em;font-size:13px">WHY I'M ASKING</p>
+          <p style="margin:0 0 18px;font-size:18px;line-height:1.6">To score the <b>Proximity</b> category at Lakpura National College, rule <b>P1</b> gives <b>7 marks</b> for each year a parent was on the register at this address — up to 35 of the 100 marks.</p>
+          <div aria-label="Reasoning chain" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+            <span style="background:#2B3E6B;border-radius:12px;padding:8px 12px;font-weight:700;font-size:14px"><span style="display:block;font-size:11px;color:#C9D3E6;font-weight:800">GOAL</span>A place at Lakpura</span>
+            <svg width="34" height="12" viewBox="0 0 34 12" aria-hidden="true"><path class="flow" d="M2 6h26" stroke="#F4A51C" stroke-width="2.5"/><path d="M26 1l6 5-6 5" fill="none" stroke="#F4A51C" stroke-width="2.5"/></svg>
+            <span style="background:#2B3E6B;border-radius:12px;padding:8px 12px;font-weight:700;font-size:14px"><span style="display:block;font-size:11px;color:#C9D3E6;font-weight:800">NEEDS</span>Proximity marks</span>
+            <svg width="34" height="12" viewBox="0 0 34 12" aria-hidden="true"><path class="flow" d="M2 6h26" stroke="#F4A51C" stroke-width="2.5"/><path d="M26 1l6 5-6 5" fill="none" stroke="#F4A51C" stroke-width="2.5"/></svg>
+            <span style="background:#2B3E6B;border-radius:12px;padding:8px 12px;font-weight:700;font-size:14px"><span style="display:block;font-size:11px;color:#C9D3E6;font-weight:800">RULE P1</span>Years on register</span>
+            <svg width="34" height="12" viewBox="0 0 34 12" aria-hidden="true"><path class="flow" d="M2 6h26" stroke="#F4A51C" stroke-width="2.5"/><path d="M26 1l6 5-6 5" fill="none" stroke="#F4A51C" stroke-width="2.5"/></svg>
+            <span style="background:#F4A51C;color:#13233F;border-radius:12px;padding:8px 12px;font-weight:800;font-size:14px"><span style="display:block;font-size:11px;font-weight:800">ASK</span>This question</span>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+  </div>
+
+  <aside class="fade-up d2" style="flex:1 1 320px;min-width:0;background:#FFFFFF;border:1px solid #E2E8F3;border-radius:30px;padding:26px">
+    <h2 class="h" style="margin:0 0 4px;font-size:22px;font-weight:800">What I know so far</h2>
+    <p style="margin:0 0 18px;color:#4A5873;font-size:14px">Tap an answer to change it</p>
+    <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px">
+      <sc-for list="{{facts}}" as="f" hint-placeholder-count="8">
+        <li>
+          <button type="button" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;background:#F5F8FD;border:0;border-radius:16px;padding:12px 14px;font:inherit;color:#13233F;cursor:pointer;min-height:44px">
+            <span><span style="display:block;font-size:13px;color:#4A5873;font-weight:700">{{f.q}}</span><span style="display:block;font-weight:800;font-size:15px">{{f.a}}</span></span>
+            <span style="flex:none;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:{{f.chipBg}};color:{{f.chipFg}}">{{f.cf}}</span>
+          </button>
+        </li>
+      </sc-for>
+    </ul>
+    <div style="margin-top:18px;background:#DDF3EF;color:#0A5F56;border-radius:16px;padding:14px 16px;font-weight:700;font-size:14px;line-height:1.5;display:flex;gap:10px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      Your child is eligible for Grade 1 in 2027 (5 years old on 31 January).
+    </div>
+  </aside>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { answer: 5, showWhy: true };
+  }
+  renderVals() {
+    var self = this;
+    var a = this.state.answer;
+    var years = [0, 1, 2, 3, 4, 5].map(function (n) {
+      var on = a === n;
+      return {
+        n: n, unit: n === 1 ? 'year' : 'years', on: on,
+        border: on ? '#0E7C70' : '#E2E8F3', bg: on ? '#0E7C70' : '#FFFFFF', fg: on ? '#FFFFFF' : '#13233F',
+        shadow: on ? '0 12px 24px rgba(14,124,112,.30)' : 'none',
+        pick: function () { self.setState({ answer: n }); }
+      };
+    });
+    var given = { chipBg: '#DDF3EF', chipFg: '#0A5F56', cf: 'Given · 100%' };
+    var assumed = { chipBg: '#FFF1D6', chipFg: '#7A4700', cf: 'Assumed · 50%' };
+    var facts = [
+      ['Date of birth', '14 March 2021', given],
+      ['Child', 'Boy', given],
+      ['Medium', 'Sinhala', given],
+      ['Parent studied at Lakpura?', 'Yes — father', given],
+      ['Sibling at any chosen school?', 'No', given],
+      ['Parent is staff / transferred officer?', 'None of these', given],
+      ['Proof of residence', 'Deed in a parent’s name', given],
+      ['Schools closer than Seethawaka', 'I don’t know → 2 (school data)', assumed]
+    ].map(function (r) { return Object.assign({ q: r[0], a: r[1] }, r[2]); });
+    var unk = a === 'unknown';
+    return {
+      years: years,
+      facts: facts,
+      unknownOn: unk,
+      unknownBorder: unk ? '#9A5B00' : '#B5C0D3',
+      unknownBg: unk ? '#FFF1D6' : '#FFFFFF',
+      pickUnknown: function () { self.setState({ answer: 'unknown' }); },
+      showWhy: this.state.showWhy,
+      toggleWhy: function () { self.setState({ showWhy: !self.state.showWhy }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

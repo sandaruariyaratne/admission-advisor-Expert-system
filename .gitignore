@@ -1,0 +1,21 @@
+# Course material and other people's data: never publish
+/full presentation.pptx
+/lecture-slides-text.txt
+/assignment instructions.png
+/spreadsheet.png
+/slides/
+
+# Python / tools
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Runtime data and backups written by the app
+grade1-es/data/feedback.csv
+grade1-es/kb/*.bak
+grade1-es/data/*.bak
+
+# Local editor / OS files
+.claude/
+.DS_Store

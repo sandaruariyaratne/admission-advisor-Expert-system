@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The problem in brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="slides.css">
+<script>if (location.search.includes('still')) document.documentElement.classList.add('still');</script>
+<style>
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 30px; }
+  .fact { display: flex; gap: 24px; align-items: flex-start; padding: 26px 30px; }
+  .fact h3 { font-size: 34px; margin-bottom: 6px; }
+  .fact p { font-size: 23px; color: var(--muted); line-height: 1.4; }
+  .cats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .cats span { font-weight: 800; font-size: 19px; padding: 6px 14px; border-radius: 999px; background: var(--soft); }
+  .goal { margin-top: 24px; background: var(--ink); color: #fff; border-radius: 30px; padding: 28px 36px; display: flex; gap: 24px; align-items: center; font-size: 29px; line-height: 1.4; }
+  .goal b { color: var(--mari); font-family: 'Baloo 2'; font-size: 32px; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="strip fade-up">
+    <div class="brand"><svg width="54" height="54" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#fff" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg><span>Grade 1 Advisor<small>THE PROBLEM IN BRIEF</small></span></div>
+    <span class="module">CM3610 · Expert Systems</span>
+  </div>
+  <p class="eyebrow fade-up d1">A local problem in Sri Lanka</p>
+  <h2 class="title fade-up d1">Getting a child into Grade 1</h2>
+  <p class="lede fade-up d2">Every year, families compete for places in popular government schools, under rules that are hard to apply to their own situation.</p>
+
+  <div class="grid">
+    <div class="card fact fade-up d2">
+      <span class="icon blue"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7zM14 3v4h4M9 13h6M9 17h4"/></svg></span>
+      <div><h3>One circular, many rules</h3><p>The Ministry of Education publishes a Grade 1 admission circular each year: eligibility, categories and a mark scheme.</p></div>
+    </div>
+    <div class="card fact fade-up d3">
+      <span class="icon teal"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span>
+      <div><h3>Six ways to apply</h3>
+        <div class="cats"><span>Proximity</span><span>Past pupil</span><span>Sibling</span><span>Education staff</span><span>Transferred officer</span><span>Returned from abroad</span></div></div>
+    </div>
+    <div class="card fact fade-up d4">
+      <span class="icon mari"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+      <div><h3>Marks decide, and places are few</h3><p>Electoral register, residence documents, distance, years at the school… A popular school may have 10 or more applicants per place.</p></div>
+    </div>
+    <div class="card fact fade-up d5">
+      <span class="icon coral"><svg viewBox="0 0 24 24"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M17 11a2.5 2.5 0 100-5M18 14c2 .6 3 2.6 3 6"/></svg></span>
+      <div><h3>Expert advice is scarce</h3><p>Parents rely on principals and experienced people, who are not always available to every family.</p></div>
+    </div>
+  </div>
+
+  <div class="goal fade-up d6">
+    <span class="icon mari" style="width:72px;height:72px"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg></span>
+    <p><b>Goal:</b> an expert system that tells a parent which schools are realistic, under which category, with what chance — and explains why.</p>
+  </div>
+</div>
+</body>
+</html>

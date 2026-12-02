@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Why an expert system</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="slides.css">
+<script>if (location.search.includes('still')) document.documentElement.classList.add('still');</script>
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 30px; }
+  .card { display: flex; flex-direction: column; gap: 12px; padding: 26px 30px; }
+  .card .icon { width: 68px; height: 68px; border-radius: 22px; }
+  .card .icon svg { width: 38px; height: 38px; }
+  .card h3 { font-size: 32px; }
+  .card p { font-size: 22px; color: var(--muted); line-height: 1.4; }
+  .card .ex { font-size: 20px; font-weight: 700; color: var(--ink); background: var(--bg); border-radius: 16px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="strip fade-up">
+    <div class="brand"><svg width="54" height="54" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#fff" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg><span>Grade 1 Advisor<small>WHY AN EXPERT SYSTEM</small></span></div>
+    <span class="module">CM3610 · Expert Systems</span>
+  </div>
+  <p class="eyebrow fade-up d1">Why this problem suits an expert system</p>
+  <h2 class="title fade-up d1">It needs an expert's way of thinking</h2>
+
+  <div class="grid">
+    <div class="card fade-up d2">
+      <span class="icon teal"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4zM8 10h8M8 14h8M8 18h5"/></svg></span>
+      <h3>Knowledge is rules</h3>
+      <p>The circular is a set of IF–THEN rules, plus an expert's rules of thumb.</p>
+      <span class="ex">IF on the register 5 years THEN 35 marks</span>
+    </div>
+    <div class="card fade-up d3">
+      <span class="icon mari"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1-1.5 2M12 16.5v.01"/></svg></span>
+      <h3>Information is incomplete</h3>
+      <p>Parents often don't know a detail, such as how many schools are closer.</p>
+      <span class="ex">“I'm not sure” must still give advice</span>
+    </div>
+    <div class="card fade-up d4">
+      <span class="icon blue"><svg viewBox="0 0 24 24"><path d="M6 3v12M18 9v12M6 15a3 3 0 100 6 3 3 0 000-6zM18 3a3 3 0 100 6 3 3 0 000-6zM6 9c0 4 12 2 12 8"/></svg></span>
+      <h3>Alternative solutions</h3>
+      <p>Several schools, and several categories for each school.</p>
+      <span class="ex">Past pupil or proximity? Which school?</span>
+    </div>
+    <div class="card fade-up d4">
+      <span class="icon violet"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+      <h3>The answer is uncertain</h3>
+      <p>Admission depends on competition and on next year's cut-off.</p>
+      <span class="ex">Bayes' theorem + MYCIN certainty</span>
+    </div>
+    <div class="card fade-up d5">
+      <span class="icon coral"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg></span>
+      <h3>Parents need reasons</h3>
+      <p>A number alone isn't enough: they need to know why, and what to do.</p>
+      <span class="ex">WHY and HOW explanations</span>
+    </div>
+    <div class="card fade-up d6">
+      <span class="icon slate"><svg viewBox="0 0 24 24"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zM19.4 13a7.6 7.6 0 000-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 00-1.7-1L15 3h-4l-.4 2.6a7.4 7.4 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 000 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4z"/></svg></span>
+      <h3>Rules change every year</h3>
+      <p>A new circular each year means the knowledge must be easy to update.</p>
+      <span class="ex">Knowledge kept apart from the engine</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

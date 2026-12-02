@@ -1,0 +1,63 @@
+/* Slides for the demo video — same design tokens as the app (grade1-es/static/style.css). 1920x1080. */
+:root {
+  --ink: #13233F; --muted: #4A5873; --bg: #F5F8FD; --line: #E2E8F3; --soft: #EEF2F8; --navy2: #2B3E6B; --on-dark: #C9D3E6;
+  --mari: #F4A51C; --mari-soft: #FFF1D6; --mari-ink: #7A4700;
+  --teal: #0E7C70; --teal-soft: #DDF3EF; --teal-ink: #0A5F56;
+  --blue: #2B63D9; --blue-soft: #E6EEFF; --blue-ink: #1D4AAE;
+  --coral: #E0533D; --coral-soft: #FDE3DE; --coral-ink: #9A2A19;
+  --violet: #5B3FC4; --violet-soft: #ECE7FF;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: 'Nunito', system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+h1, h2, h3 { font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; margin: 0; line-height: 1.08; }
+p { margin: 0; }
+.slide { position: relative; width: 1920px; height: 1080px; padding: 64px 120px; display: flex; flex-direction: column; overflow: hidden; }
+.slide.dark { background: var(--ink); color: #fff; }
+
+/* top strip shared by content slides */
+.strip { display: flex; justify-content: space-between; align-items: center; margin-bottom: 34px; }
+.brand { display: flex; align-items: center; gap: 16px; font-family: 'Baloo 2'; font-weight: 800; font-size: 28px; }
+.brand small { display: block; font-family: 'Nunito'; font-weight: 700; font-size: 15px; color: var(--muted); letter-spacing: .08em; }
+.dark .brand small { color: var(--on-dark); }
+.module { font-weight: 800; font-size: 20px; color: var(--muted); background: #fff; border: 2px solid var(--line); padding: 10px 22px; border-radius: 999px; }
+.dark .module { background: var(--navy2); border-color: var(--navy2); color: var(--on-dark); }
+.eyebrow { font-weight: 800; color: var(--teal); letter-spacing: .1em; font-size: 24px; text-transform: uppercase; margin-bottom: 12px; }
+.dark .eyebrow { color: var(--mari); }
+.title { font-size: 78px; margin-bottom: 16px; }
+.lede { font-size: 32px; color: var(--muted); line-height: 1.45; max-width: 1300px; }
+.dark .lede { color: var(--on-dark); }
+.footer-note { position: absolute; left: 120px; right: 120px; bottom: 44px; display: flex; justify-content: space-between; font-size: 18px; color: var(--muted); font-weight: 700; }
+.dark .footer-note { color: var(--on-dark); }
+
+/* pieces */
+.card { background: #fff; border: 2px solid var(--line); border-radius: 32px; padding: 34px 36px; }
+.icon { width: 84px; height: 84px; border-radius: 26px; display: grid; place-items: center; flex: none; }
+.icon svg { width: 46px; height: 46px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.teal { background: var(--teal-soft); color: var(--teal-ink); }
+.blue { background: var(--blue-soft); color: var(--blue-ink); }
+.mari { background: var(--mari-soft); color: var(--mari-ink); }
+.coral { background: var(--coral-soft); color: var(--coral-ink); }
+.violet { background: var(--violet-soft); color: var(--violet); }
+.slate { background: #E9EDF4; color: var(--ink); }
+.pill { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; padding: 10px 22px; border-radius: 999px; }
+.tick { width: 40px; height: 40px; border-radius: 50%; background: var(--teal); display: grid; place-items: center; flex: none; }
+.tick svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* motion (used when the slides are filmed; the PNG export adds ?still to switch it off) */
+.fade-up { animation: fadeUp .9s cubic-bezier(.2,.8,.2,1) both; }
+.d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .45s; } .d4 { animation-delay: .6s; } .d5 { animation-delay: .75s; } .d6 { animation-delay: .9s; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+.spin { animation: spin 22s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.drift { animation: drift 12s ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translateX(-24px); } to { transform: translateX(28px); } }
+.bob { animation: bob 2.4s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+.wave { animation: wave 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: left center; }
+@keyframes wave { 0%, 100% { transform: skewY(0); } 50% { transform: skewY(-10deg); } }
+.hand { animation: hand 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: right bottom; }
+@keyframes hand { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-18deg); } }
+.blink { animation: blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+.still *, .still *::before, .still *::after { animation: none !important; transition: none !important; }

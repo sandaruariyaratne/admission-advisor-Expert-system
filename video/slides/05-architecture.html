@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Architecture</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="slides.css">
+<script>if (location.search.includes('still')) document.documentElement.classList.add('still');</script>
+<style>
+  .flow { display: flex; align-items: stretch; gap: 0; margin-top: 40px; }
+  .box { background: #fff; border: 2px solid var(--line); border-radius: 30px; padding: 30px; display: flex; flex-direction: column; gap: 14px; }
+  .box h3 { font-size: 32px; }
+  .box p, .box li { font-size: 21px; color: var(--muted); line-height: 1.4; }
+  .box .lab { font-weight: 800; font-size: 17px; letter-spacing: .1em; text-transform: uppercase; }
+  .user { flex: 0 0 230px; align-items: center; text-align: center; justify-content: center; }
+  .ui { flex: 0 0 330px; }
+  .ie { flex: 0 0 400px; background: var(--ink); border-color: var(--ink); color: #fff; }
+  .ie p { color: var(--on-dark); }
+  .ie .lab { color: var(--mari); }
+  .kb { flex: 1 1 0; gap: 14px; }
+  .arrow { flex: 0 0 64px; display: grid; place-items: center; }
+  .cycle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 4px; }
+  .cycle span { background: var(--navy2); border-radius: 14px; padding: 12px; font-weight: 800; font-size: 19px; text-align: center; }
+  .part { border-radius: 20px; padding: 16px 20px; }
+  .part b { display: block; font-family: 'Baloo 2'; font-size: 25px; line-height: 1.15; }
+  .part small { display: block; font-size: 18px; font-weight: 700; opacity: .85; margin-top: 4px; }
+  .part code { font-size: 15px; font-weight: 700; }
+  .stats { display: flex; gap: 16px; margin-top: 30px; }
+  .stat { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 16px 26px; display: flex; align-items: baseline; gap: 12px; font-size: 22px; font-weight: 700; color: var(--muted); }
+  .stat b { font-family: 'Baloo 2'; font-size: 44px; color: var(--ink); line-height: 1; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="strip fade-up">
+    <div class="brand"><svg width="54" height="54" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#fff" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg><span>Grade 1 Advisor<small>ARCHITECTURE</small></span></div>
+    <span class="module">CM3610 · Expert Systems</span>
+  </div>
+  <p class="eyebrow fade-up d1">Three parts, kept apart</p>
+  <h2 class="title fade-up d1">How the system is built</h2>
+
+  <div class="flow">
+    <div class="box user fade-up d2">
+      <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#13233F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+      <h3>Parent</h3><p>answers questions, reads advice</p>
+    </div>
+    <div class="arrow fade-up d2"><svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true"><path d="M4 14h40M36 6l10 8-10 8" fill="none" stroke="#F4A51C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 28H12M20 20l-10 8 10 8" fill="none" stroke="#B5C0D3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="box ui fade-up d3">
+      <span class="lab" style="color:var(--blue-ink)">User interface</span>
+      <h3>Web page</h3>
+      <p>Questions, WHY and HOW explanations, results, knowledge editor.</p>
+      <p style="margin-top:auto"><b style="color:var(--ink)">HTML · CSS · JavaScript, Flask</b><br>No reasoning happens here.</p>
+    </div>
+    <div class="arrow fade-up d3"><svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true"><path d="M4 14h40M36 6l10 8-10 8" fill="none" stroke="#F4A51C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 28H12M20 20l-10 8 10 8" fill="none" stroke="#B5C0D3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="box ie fade-up d4">
+      <span class="lab">Inference engine</span>
+      <h3>CLIPS</h3>
+      <p>Matches facts against rules, again and again:</p>
+      <div class="cycle"><span>1 · Match</span><span>2 · Conflict set</span><span>3 · Conflict resolution</span><span>4 · Fire a rule</span></div>
+      <p>Forward chaining, with backward chaining (goals → questions) written as rules.</p>
+    </div>
+    <div class="arrow fade-up d4"><svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true"><path d="M4 14h40M36 6l10 8-10 8" fill="none" stroke="#F4A51C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 28H12M20 20l-10 8 10 8" fill="none" stroke="#B5C0D3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="box kb fade-up d5">
+      <span class="lab" style="color:var(--teal-ink)">Knowledge base</span>
+      <div class="part slate"><b>Problem-solving knowledge</b><small>Asking, missing information, conflict resolution. Never mentions schools, so it is reusable.</small><code>10_control.clp</code></div>
+      <div class="part teal"><b>Domain knowledge</b><small>Eligibility, marks for 6 categories, rules of thumb, Bayes + MYCIN, advice</small><code>02–04, 20–50 *.clp</code></div>
+      <div class="part mari"><b>Dynamic data</b><small>Places, applicants, cut-offs → parser → facts</small><code>schools.csv</code></div>
+    </div>
+  </div>
+
+  <div class="stats fade-up d6">
+    <span class="stat"><b>84</b> rules</span>
+    <span class="stat"><b>25</b> questions</span>
+    <span class="stat"><b>64</b> editable settings</span>
+    <span class="stat"><b>6</b> admission categories</span>
+    <span class="stat"><b>0</b> machine learning — rules only</span>
+  </div>
+</div>
+</body>
+</html>

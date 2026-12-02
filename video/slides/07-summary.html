@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Summary: expert system characteristics</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="slides.css">
+<script>if (location.search.includes('still')) document.documentElement.classList.add('still');</script>
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 44px; }
+  .item { display: flex; gap: 18px; align-items: flex-start; background: #fff; border: 2px solid var(--line); border-radius: 24px; padding: 22px 24px; }
+  .item b { display: block; font-family: 'Baloo 2'; font-size: 28px; line-height: 1.15; }
+  .item small { display: block; font-size: 20px; color: var(--muted); font-weight: 600; margin-top: 4px; line-height: 1.35; }
+  .item .tick { margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="strip fade-up">
+    <div class="brand"><svg width="54" height="54" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#F4A51C"/><path d="M9 13c4-1.5 8-1 11 1.5 3-2.5 7-3 11-1.5v15c-4-1.5-8-1-11 1.5-3-2.5-7-3-11-1.5z" fill="#fff" stroke="#13233F" stroke-width="2" stroke-linejoin="round"/><path d="M20 14.5v15" stroke="#13233F" stroke-width="2"/></svg><span>Grade 1 Advisor<small>SUMMARY</small></span></div>
+    <span class="module">CM3610 · Expert Systems</span>
+  </div>
+  <p class="eyebrow fade-up d1">What the demonstration showed</p>
+  <h2 class="title fade-up d1">Essential characteristics of an ES</h2>
+
+  <div class="grid">
+    <div class="item fade-up d2"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Separate UI, engine and knowledge</b><small>Web page · CLIPS · rule files + data</small></span></div>
+    <div class="item fade-up d2"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Domain vs problem-solving knowledge</b><small>Control rules never mention schools</small></span></div>
+    <div class="item fade-up d2"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>The system asks the questions</b><small>Backward chaining: goal → premise → question</small></span></div>
+    <div class="item fade-up d3"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Conflict set and resolution</b><small>Question order and school ranking strategies</small></span></div>
+    <div class="item fade-up d3"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Incomplete information</b><small>“I'm not sure” → assume, ignore or ask an easier question</small></span></div>
+    <div class="item fade-up d3"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Alternative solutions</b><small>Every category tried for every school</small></span></div>
+    <div class="item fade-up d4"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Uncertainty</b><small>Bayes' theorem + MYCIN certainty factors</small></span></div>
+    <div class="item fade-up d4"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Explanations: WHY and HOW</b><small>Every question and result traced to a rule</small></span></div>
+    <div class="item fade-up d4"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Recommendations</b><small>Advice and a checklist, not only a number</small></span></div>
+    <div class="item fade-up d5"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Heuristics from experience</b><small>Expert rules of thumb H1–H6</small></span></div>
+    <div class="item fade-up d5"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Red flags first</b><small>Ineligible children are stopped early</small></span></div>
+    <div class="item fade-up d5"><span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Easy knowledge maintenance</b><small>Mark-scheme form, checked before saving</small></span></div>
+  </div>
+</div>
+</body>
+</html>

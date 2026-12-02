@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grade 1 Admission Advisor</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='2' width='22' height='28' rx='2' fill='%23F7F9FC' stroke='%231E2A44' stroke-width='2'/%3E%3Cpath d='M10 3v26' stroke='%23C8322B' stroke-width='2'/%3E%3Cpath d='M12 10h13M12 16h13M12 22h13' stroke='%23CFDBEE' stroke-width='1.5'/%3E%3Cpath d='M18 9l-1.5 15' stroke='%232340A0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="title" href="/" aria-label="Grade 1 Admission Advisor, start again">
+        <span class="title-mark" aria-hidden="true">1</span>
+        <span>
+          <span class="title-name">Grade 1 Admission Advisor</span>
+          <span class="title-sub">Which government schools can your child realistically get into, and why</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <button class="nav-link is-active" data-tab="consult" aria-current="page">Advisor</button>
+        <button class="nav-link" data-tab="kb">Knowledge base</button>
+        <button class="nav-link" data-tab="about">How it works</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="tab-consult" class="panel is-active" aria-live="polite">
+      <div id="consult-view"></div>
+    </section>
+
+    <section id="tab-kb" class="panel">
+      <article class="sheet">
+        <div class="sheet-margin"><p class="margin-note">For the person who maintains the advisor. Parents don't need this page.</p></div>
+        <div class="sheet-body">
+          <h1 class="page-title">Knowledge base</h1>
+          <p class="lede">The advisor's knowledge lives in CLIPS rule files and a school data file, separate from the inference engine. Change the knowledge here and the next consultation uses it. Nothing in the engine needs to change.</p>
+
+          <section class="block">
+            <div class="block-head">
+              <h2>Check the knowledge base</h2>
+              <button class="btn" id="kb-check-btn">Run the check</button>
+            </div>
+            <p class="hint">Looks for questions no rule needs, rules that need a missing question, broken follow-up questions and quotas that don't add up.</p>
+            <ul id="kb-issues" class="issues"></ul>
+          </section>
+
+          <section class="block">
+            <div class="block-head">
+              <h2>Rules <span id="rule-count" class="count"></span></h2>
+              <input id="rule-filter" type="search" placeholder="Search rules, e.g. distance or P1" aria-label="Search rules">
+            </div>
+            <div class="rule-table-wrap"><table class="rule-table"><thead><tr><th scope="col">Rule</th><th scope="col">What it does</th><th scope="col">File</th><th scope="col">Priority</th></tr></thead><tbody id="rule-rows"></tbody></table></div>
+            <pre id="rule-source" class="code" hidden></pre>
+          </section>
+
+          <section class="block">
+            <div class="block-head">
+              <h2>Edit a rule file</h2>
+              <div class="inline-controls">
+                <select id="kb-file" aria-label="Rule file"></select>
+                <button class="btn" id="kb-save">Save file</button>
+              </div>
+            </div>
+            <p class="hint">The whole knowledge base is checked before saving. If it no longer loads, nothing is saved.</p>
+            <textarea id="kb-editor" spellcheck="false" aria-label="Rule file contents"></textarea>
+            <p id="kb-save-msg" class="status-line" role="status"></p>
+          </section>
+
+          <section class="block">
+            <div class="block-head">
+              <h2>School data</h2>
+              <button class="btn" id="csv-save">Save school data</button>
+            </div>
+            <p class="hint">Places, applicants and last year's cut-off marks. A parser turns each row into a CLIPS fact. These are sample schools.</p>
+            <textarea id="csv-editor" spellcheck="false" class="short" aria-label="School data CSV"></textarea>
+            <p id="csv-msg" class="status-line" role="status"></p>
+          </section>
+
+          <section class="block">
+            <h2>What parents said</h2>
+            <div id="feedback-list" class="hint">No feedback yet.</div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="tab-about" class="panel">
+      <article class="sheet">
+        <div class="sheet-margin"><p class="margin-note">A rule-based expert system built with the CLIPS shell. No machine learning, no language model.</p></div>
+        <div class="sheet-body prose">
+          <h1 class="page-title">How the advisor thinks</h1>
+          <p class="lede">The advisor works like an experienced admissions officer. It knows the admission rules, asks only what it needs, weighs the evidence, and can always tell you which rule led to which conclusion.</p>
+
+          <h2>Three parts, kept apart</h2>
+          <ol class="layers">
+            <li><strong>What you see</strong> is the web page: questions, answers, explanations and the knowledge editor.</li>
+            <li><strong>The inference engine</strong> is CLIPS. It matches facts against rules, builds the conflict set, picks which rule fires next, and repeats.</li>
+            <li><strong>The knowledge base</strong> is a set of CLIPS rule files plus the school data, turned into facts by a parser.</li>
+          </ol>
+
+          <h2>What makes it an expert system</h2>
+          <dl class="features">
+            <dt>It asks the questions</dt>
+            <dd>Each goal, such as "proximity marks for this school", lists what it needs. Anything missing becomes a question (backward chaining, rules BC1 and BC2). Past-pupil questions only appear if a parent studied at that school.</dd>
+            <dt>It chooses what to do next</dt>
+            <dd>When several questions or rules are possible, conflict resolution decides: most critical first, simplest first, or the CLIPS agenda order. Schools can be ordered by certainty, your preference, competition or distance.</dd>
+            <dt>It copes with "I'm not sure"</dt>
+            <dd>Depending on the question it assumes a typical value, leaves the item out, or asks an easier question instead. Each choice lowers the certainty of the result.</dd>
+            <dt>It gives alternatives</dt>
+            <dd>Every school is tried under every category that applies, so you see the best way in and the other ways too.</dd>
+            <dt>It is honest about uncertainty</dt>
+            <dd>Bayes' theorem combines how competitive the school is with how far your marks are above or below last year's cut-off. MYCIN certainty factors carry the doubt from assumed answers into the result.</dd>
+            <dt>It uses experience, not only the rule book</dt>
+            <dd>Besides the circular's marks, it applies an expert's rules of thumb: cut-offs at very popular schools tend to rise, rented addresses are often rejected at inspection, a long active past-pupil record helps, and every family should keep one safe school (rules H1 to H6).</dd>
+            <dt>It notices answers that don't fit together</dt>
+            <dd>Like a doctor who spots symptoms that contradict each other, it double-checks answers that don't usually go together, such as 13 years at a school but no A/L there, before relying on them (rules CK1 to CK4). You can confirm them or change them. It never questions values it had to assume.</dd>
+            <dt>It explains itself</dt>
+            <dd>"Why I'm asking" names the rule and goal behind every question. "How this was worked out" lists every rule that fired and the calculation.</dd>
+            <dt>It advises</dt>
+            <dd>Forward-chaining rules turn the facts into a checklist of things to do before you apply.</dd>
+            <dt>It stops early when it must</dt>
+            <dd>Eligibility rules (age, boys' or girls' school, medium) have the highest priority, so a child who can't apply isn't asked twenty questions.</dd>
+          </dl>
+          <p class="caution">The mark scheme follows the structure of the Ministry of Education Grade 1 admission circular, but the numbers and the schools are samples. Check the official circular for the admission year before relying on a result.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
